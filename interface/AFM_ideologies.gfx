@@ -1,0 +1,43 @@
+spriteTypes = {
+
+    spriteType={
+        name = "GFX_ideology_liberalism_ideology_group"
+        texturefile = "gfx/interface/ideologies/liberalism_ideology.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_chinese_socialism"
+        texturefile = "gfx/interface/ideologies/chinese_socialism.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_republican_usa"
+        texturefile = "gfx/interface/ideologies/republican_usa.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_democratic_usa"
+        texturefile = "gfx/interface/ideologies/democratic_usa.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_christian_democracy"
+        texturefile = "gfx/interface/ideologies/christian_democracy.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_peronism_ideology"
+        texturefile = "gfx/interface/ideologies/peronism_ideology.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_social_democracy_group"
+        texturefile = "gfx/interface/ideologies/social_democracy.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_conservatism_ideology_group"
+        texturefile = "gfx/interface/ideologies/conservatism_ideology.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_juche_ideology"
+        texturefile = "gfx/interface/ideologies/juche_ideology.dds"
+    }
+    spriteType = {
+        name = "GFX_ideology_marxism_leninism"
+        texturefile = "gfx/interface/ideologies/marxism_leninism.dds"
+    }
+}

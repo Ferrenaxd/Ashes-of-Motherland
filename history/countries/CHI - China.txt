@@ -1,0 +1,21 @@
+﻿capital = 524 # Taipei
+
+recruit_character = CHI_lee_teng_hui
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	basic_train = 1
+}
+set_politics = {
+	ruling_party = conservatism_ideology
+	last_election = "1990.3.21"
+	election_frequency = 72
+	elections_allowed = yes
+}
+set_popularities = {
+	conservatism_ideology = 80
+	liberalism_ideology = 10
+    social_democracy = 10
+}

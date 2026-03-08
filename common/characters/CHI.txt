@@ -1,0 +1,17 @@
+characters = {
+	
+	CHI_lee_teng_hui = {
+		name = "Lee Teng-hui"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_CHI_lee_teng_hui"       
+
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

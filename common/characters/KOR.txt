@@ -1,0 +1,16 @@
+characters = {
+	
+	KOR_rooh_tae_woo = {
+		name = "Roh Tae-woo"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_KOR_roh_tae_woo"       
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,29 @@
+﻿capital = 278
+
+oob = "ARG_1936"
+
+
+recruit_character = ARG_carlos_menem
+
+
+set_technology = {
+	interwar_artillery = 1
+	infantry_weapons1 = 1
+	infantry_weapons2 = 1
+	support_weapons = 1
+	tech_support = 1
+}
+
+set_convoys = 120
+
+set_politics = {
+	ruling_party = conservatism_ideology
+	last_election = "1989.5.14"
+	election_frequency = 72
+	elections_allowed = yes
+}
+set_popularities = {
+	conservatism_ideology = 85
+	communism = 5
+	neutrality = 10
+}

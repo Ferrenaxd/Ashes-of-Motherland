@@ -1,0 +1,47 @@
+spriteTypes = {
+
+    spriteType={
+        name = "GFX_idea_PRC_communist_party"
+        texturefile = "gfx/interface/ideas/idea_PRC_communist_party.dds"
+    }
+    spriteType={
+        name = "GFX_idea_PRC_one_china"
+        texturefile = "gfx/interface/ideas/idea_PRC_one_china.dds"
+    }
+    spriteType={
+        name = "GFX_idea_PRC_developed_economy"
+        texturefile = "gfx/interface/ideas/idea_PRC_developed_economy.dds"
+    }
+    spriteType={
+        name = "GFX_idea_SOV_dissolution_of_the_USSR"
+        texturefile = "gfx/interface/ideas/idea_SOV_dissolution_of_the_USSR.dds"
+    }
+    spriteType={
+        name = "GFX_idea_SOV_crisis_of_1993"
+        texturefile = "gfx/interface/ideas/idea_SOV_crisis_of_1993.dds"
+    }
+    spriteType={
+        name = "GFX_idea_SOV_divided_army"
+        texturefile = "gfx/interface/ideas/idea_SOV_divided_army.dds"
+    }
+    spriteType={
+        name = "GFX_idea_SOV_economic_crisis"
+        texturefile = "gfx/interface/ideas/idea_SOV_economic_crisis.dds"
+    }
+    spriteType={
+        name = "GFX_idea_SOV_rise_of_radicalism"
+        texturefile = "gfx/interface/ideas/idea_SOV_rise_of_radicalism.dds"
+    }
+    spriteType={
+        name = "GFX_idea_PRU_Shining_path_insurgency"
+        texturefile = "gfx/interface/ideas/idea_PRU_shining_path_insurgency.dds"
+    }
+    spriteType={
+        name = "GFX_idea_CHL_military_dictatorship"
+        texturefile = "gfx/interface/ideas/idea_CHL_military_dictatorship.dds"
+    }
+    spriteType={
+        name = "GFX_idea_SIA_army_of_thailand"
+        texturefile = "gfx/interface/ideas/idea_SIA_army_of_thailand.dds"
+    }
+}

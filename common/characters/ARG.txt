@@ -1,0 +1,16 @@
+characters = {
+	
+	ARG_carlos_menem = {
+		name = "Carlos Menem"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_ARG_carlos_menem"
+			}
+		}
+		country_leader = {
+			ideology = peronism_ideology
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

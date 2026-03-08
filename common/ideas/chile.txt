@@ -1,0 +1,17 @@
+ideas = {
+
+    country = {
+
+        CHL_military_dictatorship_spirit = {
+            picture = CHL_military_dictatorship
+            allowed = {
+                original_tag = CHL
+            }
+
+            modifier = {
+                stability_factor = -0.05
+                political_power_gain = -0.05
+            }
+        }
+    }
+}

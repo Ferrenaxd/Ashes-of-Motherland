@@ -1,0 +1,17 @@
+characters = {
+	
+	SPR_felipe_gonzales = {
+		name = "Felipe González"
+		portraits = {
+			civilian = {
+				large = "GFX_NOUN"       
+
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

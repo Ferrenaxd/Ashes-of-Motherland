@@ -1,0 +1,17 @@
+characters = {
+	
+	CHL_patricio_aylwin = {
+		name = "Patricio Aylwin"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_CHL_patrico_aylwin"       
+
+			}
+		}
+		country_leader = {
+			ideology = christian_democracy
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,51 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_portrait_PRC_Jiang_Zemin"
+        texturefile = "gfx/leaders/PRC/portrait_PRC_Jiang_Zemin.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_USA_bill_clinton"
+        texturefile = "gfx/leaders/USA/portrait_USA_bill_clinton.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_SOV_boris_yelstin"
+        texturefile = "gfx/leaders/SOV/portrait_SOV_boris_yelstin.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_ARG_carlos_menem"
+        texturefile = "gfx/leaders/ARG/portrait_ARG_carlos_menem.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_CHL_patrico_aylwin"
+        texturefile = "gfx/leaders/CHL/portrait_CHL_patrico_aylwin.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_PRU_alberto_fujimori"
+        texturefile = "gfx/leaders/PRU/portrait_PRU_alberto_fujimori.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_CHI_lee_teng_hui"
+        texturefile = "gfx/leaders/CHI/portrait_CHI_lee_teng_hui.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_BRA_itamar_franco"
+        texturefile = "gfx/leaders/BRA/portrait_BRA_itamar_franco.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_KOR_roh_tae_woo"
+        texturefile = "gfx/leaders/KOR/portrait_KOR_roh_tae_woo.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_CUB_fidel_castro"
+        texturefile = "gfx/leaders/CUB/portrait_CUB_fidel_castro.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_JAP_kiichi_miyazawa"
+        texturefile = "gfx/leaders/JAP/portrait_JAP_kiichi_miyazawa.tga"
+    }
+    spriteType = {
+        name = "GFX_portrait_SIA_chuan_leekpai"
+        texturefile = "gfx/leaders/SIA/portrait_SIA_chuan_leekpai.tga"
+    }
+}

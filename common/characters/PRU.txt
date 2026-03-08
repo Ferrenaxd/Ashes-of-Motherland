@@ -1,0 +1,16 @@
+characters = {
+	
+	PRU_alberto_fujimori = {
+		name = "Alberto Fujimori"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_PRU_alberto_fujimori"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

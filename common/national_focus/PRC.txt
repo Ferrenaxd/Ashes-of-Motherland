@@ -1,0 +1,79 @@
+focus_tree = {
+	id = chinese_focus
+	
+    country = {
+        base = 0
+        modifier = {
+            add = 10
+            tag = PRC
+        }
+	}
+
+	focus = {
+		id = focus_1
+		icon = GFX_N
+		x = 1
+		y = 0
+		cost = 1
+		completion_reward = {
+			army_experience = 25
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = focus_2
+		icon = GFX_N
+		prerequisite = { focus = focus_1 }
+		x = 0
+		y = 1
+		relative_position_id = army_effort
+		cost = 10
+
+		completion_reward = {
+			add_breakthrough_progress = {
+				specialization = specialization_land
+				value = 0.1
+			}
+
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+
+		}
+	}
+	focus = {
+		id = focus_3
+		icon = GFX_N
+		prerequisite = { focus = focus_1 }
+		x = 2
+		y = 1
+		relative_position_id = army_effort
+		cost = 10
+
+		completion_reward = {
+			add_breakthrough_progress = {
+				specialization = specialization_land
+				value = 0.1
+			}
+
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+
+		}
+	}
+}

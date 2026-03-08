@@ -1,0 +1,17 @@
+characters = {
+	
+	BRA_itamar_franco = {
+		name = "Itamar Franco"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_BRA_itamar_franco"       
+
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

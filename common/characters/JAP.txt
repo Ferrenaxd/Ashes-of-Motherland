@@ -1,0 +1,17 @@
+characters = {
+	
+	JAP_kiichi_miyazawa = {
+		name = "Kiichi Miyazawa"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_JAP_kiichi_miyazawa"       
+
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

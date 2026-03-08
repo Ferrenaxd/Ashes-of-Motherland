@@ -1,0 +1,17 @@
+ideas = {
+
+    country = {
+
+        PRU_sendero_luminoso_insurgency  = {
+            picture = PRU_Shining_path_insurgency
+            allowed = {
+                original_tag = PRU
+            }
+
+            modifier = {
+                stability_factor = -0.10
+                resistance_target = 0.05
+            }
+        }
+    }
+}

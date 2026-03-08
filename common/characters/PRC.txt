@@ -1,0 +1,17 @@
+characters = {
+	
+	PRC_jiang_zemin = {
+		name = "Jiang Zemin"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_PRC_Jiang_Zemin"       
+
+			}
+		}
+		country_leader = {
+			ideology = chinese_socialism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

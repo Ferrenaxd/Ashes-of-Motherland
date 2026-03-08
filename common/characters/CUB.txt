@@ -1,0 +1,17 @@
+characters = {
+	
+	CUB_fidel_castro = {
+		name = "Fidel Castro"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_CUB_fidel_castro"       
+
+			}
+		}
+		country_leader = {
+			ideology = marxism_leninism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

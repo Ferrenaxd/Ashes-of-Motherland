@@ -1,0 +1,16 @@
+characters = {
+	
+	SOV_boris_yelstin = {
+		name = "Boris Yeltsin"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_boris_yelstin"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}

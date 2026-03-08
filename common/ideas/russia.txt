@@ -1,0 +1,71 @@
+ideas = {
+
+    country = {
+
+        RUS_1990s_economic_crisis = {
+            picture = SOV_economic_crisis
+            allowed = {
+                original_tag = SOV
+            }
+
+            modifier = {
+                consumer_goods_factor = 0.15
+                stability_factor = -0.10
+                industrial_capacity_factory = -0.10
+                industrial_capacity_dockyard = -0.05
+            }
+        }
+
+        RUS_divided_army = {
+            picture = SOV_divided_army
+            allowed = {
+                original_tag = SOV
+            }
+
+            modifier = {
+                army_org_factor = -0.10
+                division_attack_factor = -0.05
+                army_experience_gain_factor = -0.05
+            }
+        }
+
+        RUS_constitutional_crisis = {
+            picture = SOV_crisis_of_1993
+            allowed = {
+                original_tag = SOV
+            }
+
+            modifier = {
+                stability_factor = -0.15
+                political_power_gain = -0.10
+            }
+        }
+
+        RUS_rise_of_radicalism = {
+            picture = SOV_rise_of_radicalism
+            allowed = {
+                original_tag = SOV
+            }
+
+            modifier = {
+                stability_factor = -0.05
+                democratic_drift = -0.05
+                communism_drift = 0.03
+                neutrality_drift = 0.02
+            }
+        }
+
+        RUS_dissolution_of_the_ussr = {
+            picture = SOV_dissolution_of_the_USSR
+            allowed = {
+                original_tag = SOV
+            }
+
+            modifier = {
+                war_support_factor = -0.10
+                stability_factor = -0.05
+                political_power_gain = -0.05
+            }
+        }
+    }
+}

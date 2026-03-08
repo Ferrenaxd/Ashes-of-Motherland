@@ -1,0 +1,67 @@
+ideas = {
+	country = {
+
+		PRC_communist_party_of_china = {
+
+			allowed = {
+				always = yes
+				tag = PRC
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			picture = PRC_communist_party
+			modifier = {
+				stability_factor = 0.15
+                political_power_gain = 0.10
+                drift_defence_factor = 0.25
+			}
+		}
+		PRC_one_china_policy = {
+
+			allowed = {
+				always = yes
+				tag = PRC
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			picture = PRC_one_china
+			modifier = {
+                stability = 0.5
+                war_support  = 0.10
+				justify_war_goal_time = -0.10
+                surrender_limit = 0.05
+			}
+		}
+		PRC_developed_economy_idea = {
+
+			allowed = {
+				always = yes
+				tag = PRC
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			picture = PRC_developed_economy
+			modifier = {
+                construction_speed = 0.10
+                industrial_capacity_factory = 0.15
+                research_speed_factor = 0.10
+                consumer_goods_factor = -0.10
+                production_efficiency_cap = 0.10
+                infrastructure_construction_speed = 0.05
+                resource_gain_efficiency = 0.05
+			}
+		}
+	}
+}

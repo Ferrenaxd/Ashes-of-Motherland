@@ -1,0 +1,16 @@
+characters = {
+	
+	NKR_kim_il_sung = {
+		name = "Kim Il-Sung"
+		portraits = {
+			civilian = {
+				large = "GFX_kim_il_sung"       
+			}
+		}
+		country_leader = {
+			ideology = juche_ideology
+			expire = "2090.3.3.3"
+			id = -1
+		}
+	}
+}
